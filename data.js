@@ -181,6 +181,41 @@ window.MAP4_DATA = {
       "type": "government",
       "pathway": "campaign",
       "desc": "County/PA disclosure records used to verify campaign receipts, expenditures, dates and filer identities."
+    },
+    {
+      "id": "parcels",
+      "label": "Parcels / land ownership",
+      "type": "land",
+      "pathway": "land",
+      "desc": "Parcel, deed, assessed-value and ownership-history layer."
+    },
+    {
+      "id": "corp_registry",
+      "label": "Corporate ownership resolver",
+      "type": "economic",
+      "pathway": "land",
+      "desc": "LLC, parent-company and officer resolution layer."
+    },
+    {
+      "id": "contracts",
+      "label": "Contracts / procurement",
+      "type": "economic",
+      "pathway": "governance",
+      "desc": "Government vendor, award, contract, amendment and payment layer."
+    },
+    {
+      "id": "lobbying",
+      "label": "Lobbying / advocacy",
+      "type": "campaign",
+      "pathway": "campaign",
+      "desc": "Registered lobbying and issue-advocacy layer."
+    },
+    {
+      "id": "pjm",
+      "label": "PJM / grid interconnection",
+      "type": "infrastructure",
+      "pathway": "project",
+      "desc": "Regional electric interconnection and transmission layer."
     }
   ],
   "edges": [
@@ -204,7 +239,15 @@ window.MAP4_DATA = {
           "url": "https://www.cumberlandcountypa.gov/27/Board-of-Commissioners",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Other",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R002",
@@ -226,7 +269,15 @@ window.MAP4_DATA = {
           "url": "https://cumberlandbusiness.com/about-us/leadership-board/",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Institutional / Governance",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R003",
@@ -248,7 +299,15 @@ window.MAP4_DATA = {
           "url": "https://www.cumberlandcountypa.gov/4561/Commissioner-Liaison-Meetings",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Institutional / Governance",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R004",
@@ -275,7 +334,15 @@ window.MAP4_DATA = {
           "url": "https://cumberlandbusiness.com/about-us/leadership-board/",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Institutional / Governance",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R005",
@@ -302,7 +369,15 @@ window.MAP4_DATA = {
           "url": "https://cumberlandbusiness.com/about-us/industrial-development-authority/",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Other",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R006",
@@ -329,7 +404,15 @@ window.MAP4_DATA = {
           "url": "https://cumberlandbusiness.com/our-services/overview/",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Other",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R007",
@@ -351,7 +434,15 @@ window.MAP4_DATA = {
           "url": "https://www.cumberlandcountypa.gov/1898/Campaign-Finance-Reporting",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Unverified",
+      "relationship_type": "Other",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R010",
@@ -367,7 +458,15 @@ window.MAP4_DATA = {
       "evidence": "verified",
       "verified": true,
       "desc": "Development capital is organized through the project entities.",
-      "sources": []
+      "sources": [],
+      "confidence": "Corroborated",
+      "relationship_type": "Other",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R011",
@@ -389,7 +488,15 @@ window.MAP4_DATA = {
           "url": "https://www.powerhousedata.com/news/pennsylvania-data-center-partners-and-powerhouse-data-centers-launch-joint-venture-to-build-next-gen-1-35-gw-hyperscale-data-center-campus-in-carlisle-pennsylvania",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Financial / Commercial",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R012",
@@ -411,7 +518,15 @@ window.MAP4_DATA = {
           "url": "https://www.powerhousedata.com/news/pennsylvania-data-center-partners-and-powerhouse-data-centers-launch-joint-venture-to-build-next-gen-1-35-gw-hyperscale-data-center-campus-in-carlisle-pennsylvania",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Infrastructure",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R013",
@@ -433,7 +548,15 @@ window.MAP4_DATA = {
           "url": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54936/Pennsylvania-Digital-PAX-1-Phase-1A-Final-LD-Review-Report-2026-02-19",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Regulatory / Land Use",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R014",
@@ -455,7 +578,15 @@ window.MAP4_DATA = {
           "url": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54948/Pennsylvania-Digital-PAX-1-Final-SD-Review-Report-2026-03-05",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Regulatory / Land Use",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R015",
@@ -477,7 +608,15 @@ window.MAP4_DATA = {
           "url": "https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Regulatory / Land Use",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R016",
@@ -499,7 +638,15 @@ window.MAP4_DATA = {
           "url": "https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Regulatory / Land Use",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R017",
@@ -521,7 +668,15 @@ window.MAP4_DATA = {
           "url": "https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Regulatory / Land Use",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R018",
@@ -543,7 +698,15 @@ window.MAP4_DATA = {
           "url": "https://www.cumberlandcountypa.gov/DocumentCenter/View/54936/Pennsylvania-Digital-PAX-1-Phase-1A-Final-LD-Review-Report-2026-02-19",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Regulatory / Land Use",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R019",
@@ -565,7 +728,15 @@ window.MAP4_DATA = {
           "url": "https://middlesextwp.com/departments/boards/",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Institutional / Governance",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R020",
@@ -587,7 +758,15 @@ window.MAP4_DATA = {
           "url": "https://middlesextwp.com/departments/boards/",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Institutional / Governance",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R021",
@@ -609,7 +788,15 @@ window.MAP4_DATA = {
           "url": "https://middlesextwp.com/",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Regulatory / Land Use",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R022",
@@ -631,7 +818,15 @@ window.MAP4_DATA = {
           "url": "https://www.commondreams.org/news/data-center-pennsylvania-town",
           "type": "secondary"
         }
-      ]
+      ],
+      "confidence": "Corroborated",
+      "relationship_type": "Infrastructure",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R023",
@@ -653,7 +848,15 @@ window.MAP4_DATA = {
           "url": "https://www.fox43.com/article/news/local/cumberland-county/middlesex-township-outlines-proposed-community-benefit-agreement-with-pax-1-data-center-developers/521-f4880e77-fc1a-4784-a398-21b579f1ec72",
           "type": "secondary"
         }
-      ]
+      ],
+      "confidence": "Corroborated",
+      "relationship_type": "Financial / Commercial",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R024",
@@ -675,7 +878,15 @@ window.MAP4_DATA = {
           "url": "https://middlesextwp.com/",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Institutional / Governance",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R025",
@@ -697,7 +908,15 @@ window.MAP4_DATA = {
           "url": "https://stoppax1.com/legal-challenges",
           "type": "advocacy"
         }
-      ]
+      ],
+      "confidence": "Corroborated",
+      "relationship_type": "Litigation / Oversight",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "R026",
@@ -719,7 +938,15 @@ window.MAP4_DATA = {
           "url": "https://stoppax1.com/legal-challenges",
           "type": "advocacy"
         }
-      ]
+      ],
+      "confidence": "Corroborated",
+      "relationship_type": "Regulatory / Land Use",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "CF001",
@@ -744,7 +971,15 @@ window.MAP4_DATA = {
           "url": "https://www.transparencyusa.org/pa/committee/greater-harrisburg-association-of-realtorsr-pac-2007037",
           "type": "secondary"
         }
-      ]
+      ],
+      "confidence": "Secondary",
+      "relationship_type": "Financial / Commercial",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "CF002",
@@ -769,7 +1004,15 @@ window.MAP4_DATA = {
           "url": "https://www.transparencyusa.org/pa/committee/greater-harrisburg-association-of-realtorsr-pac-2007037",
           "type": "secondary"
         }
-      ]
+      ],
+      "confidence": "Secondary",
+      "relationship_type": "Financial / Commercial",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "CF003",
@@ -794,7 +1037,15 @@ window.MAP4_DATA = {
           "url": "https://www.transparencyusa.org/pa/committee/pennsylvania-prosperity-pac-pac-20150216/payments?cycle=2017-to-now",
           "type": "secondary"
         }
-      ]
+      ],
+      "confidence": "Secondary",
+      "relationship_type": "Financial / Commercial",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "CF004",
@@ -819,7 +1070,15 @@ window.MAP4_DATA = {
           "url": "https://www.transparencyusa.org/pa/committee/pennsylvania-prosperity-pac-pac-20150216/payments?cycle=2017-to-now",
           "type": "secondary"
         }
-      ]
+      ],
+      "confidence": "Secondary",
+      "relationship_type": "Financial / Commercial",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "CF005",
@@ -844,7 +1103,15 @@ window.MAP4_DATA = {
           "url": "https://www.transparencyusa.org/pa/committee/cumberland-co-rep-com-pac-8000392",
           "type": "secondary"
         }
-      ]
+      ],
+      "confidence": "Secondary",
+      "relationship_type": "Financial / Commercial",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "CF006",
@@ -869,7 +1136,15 @@ window.MAP4_DATA = {
           "url": "https://www.transparencyusa.org/pa/contributor/kelly-neiderer-campaign",
           "type": "secondary"
         }
-      ]
+      ],
+      "confidence": "Secondary",
+      "relationship_type": "Financial / Commercial",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "CF007",
@@ -894,7 +1169,15 @@ window.MAP4_DATA = {
           "url": "https://www.cumberlandcountypa.gov/1898/Campaign-Finance-Reporting",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Other",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "CF008",
@@ -919,7 +1202,15 @@ window.MAP4_DATA = {
           "url": "https://www.transparencyusa.org/pa/payee/kelly-neiderer-campaign",
           "type": "secondary"
         }
-      ]
+      ],
+      "confidence": "Corroborated",
+      "relationship_type": "Other",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "CF009",
@@ -944,7 +1235,15 @@ window.MAP4_DATA = {
           "url": "https://www.cumberlandcountypa.gov/27/Board-of-Commissioners",
           "type": "primary"
         }
-      ]
+      ],
+      "confidence": "Verified Primary",
+      "relationship_type": "Other",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     },
     {
       "id": "CF010",
@@ -969,7 +1268,135 @@ window.MAP4_DATA = {
           "url": "https://www.transparencyusa.org/pa/payee/kelly-and-nate-for-cumberland",
           "type": "secondary"
         }
-      ]
+      ],
+      "confidence": "Corroborated",
+      "relationship_type": "Other",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
+    },
+    {
+      "id": "F001",
+      "source": "pax",
+      "target": "parcels",
+      "grade": "D",
+      "pathway": "land",
+      "relationship": "parcel / deed research",
+      "date": "",
+      "amount": null,
+      "amount_type": "",
+      "decision": "research layer not yet populated",
+      "evidence": "unverified",
+      "verified": false,
+      "desc": "Framework edge; add only after primary-record verification.",
+      "sources": [],
+      "confidence": "Unverified",
+      "relationship_type": "Research Framework",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
+    },
+    {
+      "id": "F002",
+      "source": "parcels",
+      "target": "corp_registry",
+      "grade": "D",
+      "pathway": "land",
+      "relationship": "entity resolution",
+      "date": "",
+      "amount": null,
+      "amount_type": "",
+      "decision": "research layer not yet populated",
+      "evidence": "unverified",
+      "verified": false,
+      "desc": "Framework edge; add only after primary-record verification.",
+      "sources": [],
+      "confidence": "Unverified",
+      "relationship_type": "Research Framework",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
+    },
+    {
+      "id": "F003",
+      "source": "contracts",
+      "target": "commissioners",
+      "grade": "D",
+      "pathway": "governance",
+      "relationship": "procurement / contract overlay",
+      "date": "",
+      "amount": null,
+      "amount_type": "",
+      "decision": "research layer not yet populated",
+      "evidence": "unverified",
+      "verified": false,
+      "desc": "Framework edge; add only after primary-record verification.",
+      "sources": [],
+      "confidence": "Unverified",
+      "relationship_type": "Research Framework",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
+    },
+    {
+      "id": "F004",
+      "source": "lobbying",
+      "target": "commissioners",
+      "grade": "D",
+      "pathway": "campaign",
+      "relationship": "lobbying / policy advocacy overlay",
+      "date": "",
+      "amount": null,
+      "amount_type": "",
+      "decision": "research layer not yet populated",
+      "evidence": "unverified",
+      "verified": false,
+      "desc": "Framework edge; add only after primary-record verification.",
+      "sources": [],
+      "confidence": "Unverified",
+      "relationship_type": "Research Framework",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
+    },
+    {
+      "id": "F005",
+      "source": "power",
+      "target": "pjm",
+      "grade": "D",
+      "pathway": "project",
+      "relationship": "grid interconnection overlay",
+      "date": "",
+      "amount": null,
+      "amount_type": "",
+      "decision": "research layer not yet populated",
+      "evidence": "unverified",
+      "verified": false,
+      "desc": "Framework edge; add only after primary-record verification.",
+      "sources": [],
+      "confidence": "Unverified",
+      "relationship_type": "Research Framework",
+      "retrieved_on": "2026-08-23",
+      "causal_nexus": "Not established",
+      "vote_status": "Unknown / not applicable",
+      "filing_id": "",
+      "parcel_id": "",
+      "contract_id": ""
     }
   ],
   "events": [
