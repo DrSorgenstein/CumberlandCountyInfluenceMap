@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cumberland County Influence Map 4.0 — forensic public-record timeline and network explorer.">
+<title>Cumberland County Influence Map 5.0</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/cytoscape@3.30.2/dist/cytoscape.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="rail">
+    <div class="brand">
+      <div class="seal">5.0</div>
+      <div><h1>Cumberland County<br>Influence Map</h1><p>Forensic public-record explorer</p></div>
+    </div>
+
+    <div class="caution"><b>Evidence grade ≠ wrongdoing.</b><span>This tool documents relationships, money, participation and decisions. Causation or misconduct requires separate proof.</span></div>
+
+    <nav class="view-tabs" aria-label="Views">
+      <button class="tab active" data-view="network">Network</button>
+      <button class="tab" data-view="timeline">Timeline</button>
+      <button class="tab" data-view="ledger">Evidence ledger</button>
+      <button class="tab" data-view="campaign">Campaign overlay</button>
+    </nav>
+
+    <section class="filter">
+      <h2>Pathways</h2>
+      <label><input type="checkbox" data-pathway="project" checked> PAX-1 project</label>
+      <label><input type="checkbox" data-pathway="governance" checked> County governance</label>
+      <label><input type="checkbox" data-pathway="oversight" checked> Civic / judicial oversight</label>
+      <label><input type="checkbox" data-pathway="campaign" checked> Campaign finance</label>
+    </section>
+
+    <section class="filter">
+      <h2>Evidence grades</h2>
+      <label><input type="checkbox" data-grade="A" checked><span class="chip a">A</span> Financial / contractual</label>
+      <label><input type="checkbox" data-grade="B" checked><span class="chip b">B</span> Institutional / professional</label>
+      <label><input type="checkbox" data-grade="C" checked><span class="chip c">C</span> Same project / decision</label>
+      <label><input type="checkbox" data-grade="D" checked><span class="chip d">D</span> Unverified / investigate</label>
+    </section>
+
+    <section class="filter">
+      <h2>Search</h2>
+      <input id="search" type="search" placeholder="Person, project, body, source…">
+    </section>
+
+    <section class="filter">
+      <h2>Minimum verification</h2>
+      <select id="verification">
+        <option value="all">All records</option>
+        <option value="primary">Primary-source supported</option>
+        <option value="verified">Verified / corroborated</option>
+      </select>
+    </section>
+
+    <div class="rail-actions">
+      <button id="reset">Reset</button>
+      <button id="fit" class="secondary">Fit graph</button>
+    </div>
+  </aside>
+
+  <main class="content">
+    <header class="hero">
+      <div>
+        <div class="eyebrow">Version 5.0 · unified public-record intelligence map</div>
+        <h2>Who acted, when, for what amount, and what happened next?</h2>
+      </div>
+      <div class="metrics">
+        <div><strong id="mNodes">0</strong><span>nodes</span></div>
+        <div><strong id="mEdges">0</strong><span>relations</span></div>
+        <div><strong id="mEvents">0</strong><span>events</span></div>
+        <div><strong id="mMoney">$0</strong><span>tracked $*</span></div>
+      </div>
+    </header>
+
+    <div class="money-note">*Tracked dollar values are not additive where they describe different measures (project cost, grants, loans, proposed benefits). Each amount is labeled by type.</div>
+
+    <section id="networkView" class="view active">
+      <div class="workspace">
+        <div class="card graph">
+          <div class="card-head">
+            <div class="legend">
+              <span><i class="dot govt"></i>Government</span>
+              <span><i class="dot econ"></i>Economic development</span>
+              <span><i class="dot dev"></i>Developer/capital</span>
+              <span><i class="dot infra"></i>Infrastructure</span>
+              <span><i class="dot civic"></i>Civic/courts</span>
+              <span><i class="dot campaign"></i>Campaign finance</span>
+            </div>
+            <small>Tap a node or edge</small>
+          </div>
+          <div id="cy"></div>
+        </div>
+        <aside id="detail" class="card detail">
+          <div class="empty"><div>◎</div><h3>Select evidence</h3><p>Relationship grade, date, amount, decision status and source provenance will appear here.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="timelineView" class="view">
+      <div class="card">
+        <div class="card-head"><div><div class="eyebrow">Chronology</div><h3>Public-record event timeline</h3></div><small>Newest verified records included through Aug. 2026</small></div>
+        <div id="timeline" class="timeline"></div>
+      </div>
+    </section>
+
+    <section id="ledgerView" class="view">
+      <div class="card">
+        <div class="card-head"><div><div class="eyebrow">Evidence ledger</div><h3>Auditable relationship register</h3></div><button id="downloadCsv" class="tiny">Download CSV</button></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>Grade</th><th>Date</th><th>From → To</th><th>Relationship</th><th>Amount</th><th>Decision/status</th><th>Evidence</th></tr></thead>
+            <tbody id="ledgerBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="campaignView" class="view">
+      <div class="campaign-grid">
+        <div class="card">
+          <div class="card-head"><div><div class="eyebrow">Campaign-finance overlay</div><h3>Money into and between political committees</h3></div><small>Contribution ≠ causation</small></div>
+          <div id="campaignCards" class="campaign-cards"></div>
+        </div>
+        <aside class="card methodology">
+          <div class="eyebrow">Interpretation rule</div>
+          <h3>What this layer does — and does not — show</h3>
+          <p>A campaign payment establishes a financial relationship. It does not establish that an officeholder changed a vote, contract, zoning action, or appointment because of that payment.</p>
+          <div class="method-step"><b>1. Contribution</b><span>Who paid whom, how much, and when?</span></div>
+          <div class="method-step"><b>2. Identity</b><span>What committee, employer, industry, or officeholder is involved?</span></div>
+          <div class="method-step"><b>3. Chronology</b><span>What public decisions occurred afterward?</span></div>
+          <div class="method-step"><b>4. Documentary nexus</b><span>Did communications, recusals, contracts, or records actually connect the two?</span></div>
+          <div class="method-step danger"><b>5. Causation</b><span>Never infer quid pro quo from timing alone.</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="card architecture">
+      <div class="card-head"><div><div class="eyebrow">Merged architecture</div><h3>Where the two pathways intersect</h3></div></div>
+      <div class="path-grid">
+        <article><b>Project chain</b><p>Developers/capital → PAX-1 → water/power → Middlesex regulatory decisions → county planning review → negotiated benefits → residents/courts.</p></article>
+        <article><b>Governance chain</b><p>County voters → commissioners → appointments/liaisons → CAEDC + Planning + transportation/IDA → private-sector institutional network.</p></article>
+        <article class="intersection"><b>High-value intersection</b><p>Planning, infrastructure, grants/financing, appointments, land-development reviews and negotiated agreements are the points where private investment becomes a public decision.</p></article>
+      </div>
+    </section>
+
+    <footer><span>Research tool — primary records should control over secondary summaries.</span><a href="sources.html">Source register →</a></footer>
+  </main>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

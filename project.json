@@ -1,0 +1,16 @@
+{
+  "name": "Cumberland County Influence Map",
+  "version": "5.0",
+  "description": "Unified network, timeline, evidence ledger, campaign-finance overlay, and source register for Cumberland County, Pennsylvania.",
+  "features": [
+    "Interactive influence network",
+    "A-D evidence grading",
+    "Project/governance/oversight/campaign filters",
+    "Public-record event timeline",
+    "Evidence ledger",
+    "Campaign-finance overlay",
+    "CSV export",
+    "Source provenance register",
+    "Responsive GitHub Pages deployment"
+  ]
+}
